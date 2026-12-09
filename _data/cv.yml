@@ -26,9 +26,11 @@
           of Science in Data Science.
         - >-
           Honors: Levine Scholar (Premier Merit Scholarship), Chancellor's List
-          — Fall 2023 - Spring 2025.
-        - "Chancellor's List — Fall 2023–Spring 2026."
+          — Fall 2023–Spring 2026.
         - "GPA: 4.0/4.0"
+        - >-
+          Honors Thesis: From Classroom to Career: A Dual-Study Examination of
+          Student Persistence in AI.
     - title: "Tampere University"
       institution: "Tampere, Finland"
       year: "Jan–May 2026"
@@ -40,12 +42,18 @@
   contents:
     - title: "Fulbright Canada MITACS Globalink Research Intern"
       institution: "SHARE Lab — Advisor: Dr. Sharon Ferguson, University of Waterloo, Waterloo, ON, Canada"
-      year: "May 2026–"
+      year: "May–Aug 2026"
       description:
         - >-
-          Investigating factors influencing ML/AI career persistence by scraping
-          and analyzing university curricula, mapping experiential-learning gaps,
-          and modeling how academic pathways shape students' perceived career fit.
+          Designed and evaluated a classroom intervention aimed at increasing
+          career-fit confidence in AI; analyzed survey data to identify factors
+          associated with career persistence among students from non-traditional
+          backgrounds.
+        - >-
+          Led a quantitative study linking co-op placement outcomes with
+          university curricula to identify factors associated with early-career
+          AI employment and characterize curricular responses to changing
+          labor-market demand.
 
     - title: "Code In Place Section Leader"
       institution: "Stanford School of Engineering, Remote"
@@ -67,17 +75,12 @@
 
     - title: "Teaching Assistant"
       institution: "UNC Charlotte College of Computing & Informatics, Charlotte, NC"
-      year: "Aug 2025–Dec 2025"
+      year: "Aug 2025–Dec 2025; Aug 2026–Present"
       description:
         - >-
-          Develop and grade hands-on data mining exercises on clustering,
-          classification, and regression, providing detailed feedback that
-          enhances student comprehension and problem-solving skills.
-        - >-
-          Lead student code review and office hours for a Data Mining course of
-          70+ students, guiding them through classical machine learning
-          techniques.
-        - "Role concluded December 2025."
+          Develop and grade hands-on assignments and lead code reviews on
+          machine learning techniques and data science concepts for a 70+
+          student data mining course and a 100+ student data science studio.
 
     - title: "E3 Technical Fellow"
       institution: "CodePath, Charlotte, NC"
@@ -94,7 +97,7 @@
 
     - title: "Ignite Fellow"
       institution: "Teach for America, Remote"
-      year: "Sep–Dec 2025"
+      year: "Sep–Dec 2025; Aug 2026–Present"
       description:
         - >-
           Taught middle school students key mathematical topics, increasing
@@ -174,31 +177,40 @@
         - >-
           Review student submissions and provide editorial feedback to improve
           clarity, structure, and impact across a variety of disciplines.
+        - >-
+          Managed the peer-review and publication process for 10+ research
+          articles; recruited and trained 30+ student reviewers and expanded
+          the journal's digital audience to 1,600+ active users.
+
+    - title: "Technology Tutor"
+      institution: "Charlotte Mecklenburg Library, Charlotte, NC"
+      year: "Jan 2024–Present"
+      description:
+        - >-
+          Provide basic technology assistance, job application assistance, and
+          e-resource assistance to library patrons at the University City
+          Regional location.
 
     - title: "AI & HPC Researcher"
-      institution: "Data Intelligence Research (DIR) Lab — Advisors: Dr. Dong Dai, Chris Egersdoerfer, Charlotte, NC"
+      institution: "Data Intelligence Research (DIR) Lab, University of Delaware — Advisor: Dr. Dong Dai, Chris Egersdoerfer Charlotte, NC"
       year: "Aug 2023–Present"
       description:
         - >-
-          Analyze the performance of large language models for interpreting
-          complex high-performance computing (HPC) logs via a scientific
-          paper-based RAG system, reducing hallucination rates.
+          Designed and evaluated a scientific-paper-grounded RAG system to
+          interpret Darshan I/O traces, reducing hallucinations and improving
+          diagnosis performance in identifying I/O issues.
         - >-
-          Enhance the performance of language models for I/O trace log analysis,
-          increasing the consistency and accuracy of results by 80% through
-          prompt engineering and evaluation techniques.
+          Built an LLM evaluation and benchmarking interface to systematically
+          track pipeline modifications and compare proprietary and open-source
+          models.
         - >-
-          Utilize LLM evaluation frameworks to benchmark system improvements and
-          guide modifications to the RAG pipeline, increasing development speed
-          and impact.
+          Developing a source-aware agentic autotuner using an iterative
+          reduction framework and autonomous tool-calling to autotune scientific
+          applications across heterogeneous hardware architectures.
         - >-
-          Evaluated LLMs for interpreting complex HPC I/O logs using a
-          scientific-paper-grounded RAG system, reducing hallucinations in
-          performance-diagnosis responses.
-        - >-
-          Built an LLM evaluation and benchmarking interface to track RAG pipeline
-          changes, enabling systematic comparison of retrieval, prompting, and
-          generation strategies.
+          Benchmarked autotuning across CloudLab clusters, cutting required
+          trial evaluations by up to 96.2% while maintaining configuration
+          quality compared to a traditional Bayesian optimizer.
 
     - title: "Data Science and AI Engineer Intern"
       institution: "Charlotte Works, Charlotte, NC"
@@ -213,14 +225,14 @@
           uncover key labor trends and growth opportunities in Mecklenburg
           County, leading to actionable suggestions for economic development.
 
-    - title: "ML Research Assistant"
-      institution: "PICTure Research Group, Raleigh, NC"
+    - title: "MLSys Research Assistant"
+      institution: "PICTure Research Group, North Carolina State University — Advisor: Dr. Xipeng Shen, Raleigh, NC"
       year: "Jun–Aug 2022"
       description:
         - >-
-          Improved the efficiency of machine learning-based learned indexes in
-          high-write environments through an optimized retraining model,
-          reducing accuracy degradation by 60%.
+          Developed an optimized retraining strategy for learned indexes under
+          high-write workloads, reducing workload-induced accuracy degradation
+          by 60%.
         - >-
           Presented the capabilities of learned indexes at the NCSSM Mentorship
           Research Symposium to a diverse audience.
@@ -228,6 +240,10 @@
 - title: Publications
   type: list
   contents:
+    - >-
+      A. Sareen*, C. Egersdoerfer*, and D. Dai, "Iterative Reduction for
+      Source-Aware Agentic Autotuning of HPC Applications," manuscript in
+      preparation. (*Equal contribution.)
     - >-
       C. Egersdoerfer, A. Sareen, J. L. Bez, S. Byna, D. D. Xu, and D. Dai,
       "IOAgent: Democratizing Trustworthy HPC I/O Performance Diagnosis
@@ -246,6 +262,11 @@
 - title: Technical Presentations
   type: list
   contents:
+    - >-
+      "Iterative Reduction for Source-Aware Agentic Autotuning of HPC
+      Applications," Gulf Coast Undergraduate Research Symposium, Computer
+      Engineering and Electrical Engineering Division, October 2026, Houston, TX
+      (Oral Presentation).
     - >-
       "Exploring the Performance of AI-Based HPC I/O Performance Diagnoses
       Across Multiple Models," State of North Carolina Undergraduate Research
@@ -270,9 +291,21 @@
       Barry M. Goldwater Scholarship: Named a 2026 Goldwater Scholar—the
       preeminent national honor for STEM researchers—for demonstrating
       exceptional potential in artificial intelligence and parallel computing.
-      Awarded 2026.
+      Valued at $7,500. Awarded 2026.
     - >-
-      George Barthalmus Undergraduate Research Award: promotes early
+      Scholarly Undergraduate Research Award: $3,000 awarded through a
+      competitive university-wide program to support the completion of my
+      honors thesis. Awarded 2026.
+    - >-
+      Incoming CI Compass Fellow (CICF): selected for an undergraduate
+      fellowship in scientific cyberinfrastructure, supported by the National
+      Science Foundation. Awarded 2026.
+    - >-
+      DAAD RISE Germany Scholarship: selected for a competitive international
+      research internship by the German Academic Exchange Service. Awarded
+      2026, but declined.
+    - >-
+      George Barthalmus Undergraduate Research Award: $500 award to promote early
       involvement in research by supporting sophomores in projects of their own
       design. Awarded 2024.
     - >-
@@ -281,7 +314,7 @@
       to community service, and ethical leadership. Provides up to eight
       semesters of educational costs plus funding for four summer experiences
       in outdoor leadership, nonprofit service, pre-professional development,
-      and international education. Awarded 2023.
+      and international education. Valued at $129,000. Awarded 2023.
     - >-
       National Cyber Scholar with Honors: earned a top score among high school
       students nationwide by solving real-world cybersecurity problems and
@@ -297,17 +330,18 @@
         Operating Systems & Networks, Natural Language Processing, Artificial
         Intelligence, Machine Learning, Data Mining, Applied Regression,
         Multivariate Analysis, Multivariable Calculus, Computer Architecture,
-        Fine-tuning Large Language Models, Complex Networks.
+        Computer Vision, Fine-tuning Large Language Models (Graduate-level),
+        Complex Networks (Graduate-level).
     - name: Languages
       value: >-
-        Python, Java, SQL, C/C++, SAS, JavaScript, HTML/CSS, RISC-V.
+        Python, Java, SQL, C/C++, SAS, JavaScript, HTML/CSS, RISC-V, LaTeX.
     - name: Developer Tools
       value: >-
-        Git, VS Code, AWS SageMaker, AWS Bedrock, AWS Redshift, BigQuery,
+        Git, Linux, Slurm, VS Code, AWS SageMaker, AWS Bedrock, AWS Redshift, BigQuery,
         PyCharm, IntelliJ.
     - name: Libraries and Tools
       value: >-
-        Pandas, Polars, NumPy, Matplotlib, DsPy, ChromaDB, Plotly,
+        Pandas, Polars, NumPy, PyTorch, TensorFlow, Matplotlib, DsPy, ChromaDB, Plotly,
         Scikit-learn, spaCy, BeautifulSoup, Streamlit, Selenium, Flask.
     - name: Clubs and Organizations
       value: >-
